@@ -1,0 +1,47 @@
+
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Composer
+/vendor/
+composer.lock
+
+# Node (if using npm/yarn for frontend)
+/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs & cache
+/application/logs/*
+!/application/logs/index.html
+
+/application/cache/*
+!/application/cache/index.html
+
+# Sessions (if file driver used)
+/application/sessions/*
+!/application/sessions/index.html
+
+# Environment config
+/.env
+.env.*
+/config/development
+/config/testing
+/config/production
+
+# System core (if using composer)
+/system/
+
+# Other build / dist stuff
+/dist/
+/build/
+/coverage/
+/public/uploads/*
+!/public/uploads/index.html
